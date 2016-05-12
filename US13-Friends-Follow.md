@@ -1,3 +1,7 @@
-**Como** usuario de la aplicación<br />
-**Deseo** poder agregar amigos y seguir gente de la app<br />
-**De tal manera que** pueda generar un circulo de amigos en base agusto, cafeterias,etc.
+**Como** usuario de la aplicación   
+**Deseo** poder seguir a otros usuarios   
+**De tal manera que** pueda saber que están tomando los demás
+
+Criterios de aceptación:
+
+* Posible notificación cuando alguien toma un café
