@@ -3,7 +3,7 @@ Welcome to the checkable wiki!
 * Historias de Usuario
 - [[US1-Sign in]]
 - [[US2-Sign up]]
-- [[US3-Sign up FaceBook]]
+- [[US3-Sign up Facebook]]
 - [[US4-Check-in]]
 - [[US5-Foto]]
 - [[US6-FourSquare]]
