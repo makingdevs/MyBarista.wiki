@@ -1,3 +1,3 @@
-**Como** usuario de la aplicación<br />
-**Desea** realizar búsquedas de cafés, métodos, barista, cafeterias,etc. <br />
-**De tal manera que** pueda encontrar mis preferencias en cafes
+**Como** usuario de la aplicación    
+**Desea** realizar búsquedas de cafés, métodos, barista, cafeterias   
+**De tal manera que** pueda encontrar un listado que coincida con mi búsqueda
