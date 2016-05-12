@@ -3,9 +3,16 @@
 **De tal manera** que pueda ingresar datos del cafe que estoy tomando
 
 ### Criterios de aceptación
-Los datos del registro 
-* Lugar
+Los datos del registro:
+
 * Metodo
-* Origen
-* Precio
-* Fecha
+  * Espresso
+  * Americano
+  * Goteo
+  * Prensa
+  * Sifón
+  * Otro
+* Origen del café: Estado y municipio(Opcional)
+* Precio(Opcional)
+* Fecha de registro, tomada del dispositivo
+* Notas de la bebida(Opcional)
