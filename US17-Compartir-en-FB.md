@@ -1,0 +1,3 @@
+**Como** usuario de myBarista
+**Deseo** compartir mi publicación en FB
+**De tal manera que** ....
