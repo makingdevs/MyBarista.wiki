@@ -8,3 +8,4 @@ Criterios de aceptación:
   * Nombre
   * Lugar(Opcional), usar la iontegración de lugares de la US6
   * Foto(Opcional)
+  * El barista deberá ser accedido desde el detalle del checkin
