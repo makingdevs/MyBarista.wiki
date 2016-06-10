@@ -20,3 +20,4 @@ Welcome to the checkable wiki!
 - [[US17-Compartir en FB]]
 - [[US18 Checkin con 4sq]]
 - [[US19 Timeline]]
+- [[US20 Notificacion de comentarios]]
