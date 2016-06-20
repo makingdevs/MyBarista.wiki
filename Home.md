@@ -1,5 +1,8 @@
 Welcome to the checkable wiki!
 
+* Configuración de la aplicación
+- [[Configuracion del app android]]
+
 * Historias de Usuario
 - [[US1-Sign in - Login]]
 - [[US2-Sign up - Registration]]
