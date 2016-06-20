@@ -2,6 +2,7 @@ Welcome to the checkable wiki!
 
 * Configuración de la aplicación
 - [[Configuracion del app android]]
+- [[Configuracion del app rails]]
 
 * Historias de Usuario
 - [[US1-Sign in - Login]]
