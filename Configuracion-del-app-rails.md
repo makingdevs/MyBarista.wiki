@@ -1,4 +1,4 @@
-'Acceso a foursquare'   
+**Acceso a foursquare**   
 Se agrega las siguientes variables de entorno:  
 ``` 
 export FOURSQUARE_APP_ID=Client ID foursquare   
