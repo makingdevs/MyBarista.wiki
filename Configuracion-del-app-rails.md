@@ -31,8 +31,6 @@ environment:
 
 Se hacen a través del archivo **secrets.yml**, el cual tendría un formato como el siguiente:
 
-Se comporta de la misma forma que la configuración de base de datos(no versionado y en el mismo path que deja capistrano).
-
 ```yaml
 development:
   secret_key_base: makingdevs
@@ -52,3 +50,4 @@ environment:
   aws_bucket_name: dev.mybarista.com
   aws_bucket_region: us-east-1
 ```
+Se comporta de la misma forma que la configuración de base de datos(no versionado y en el mismo path que deja capistrano).
