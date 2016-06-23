@@ -36,14 +36,19 @@ Se comporta de la misma forma que la configuración de base de datos(no versiona
 ```yaml
 development:
   secret_key_base: makingdevs
+  foursquare_app_id: id_seguro
+  foursquare_app_secret: secret_seguro
+  aws_access_key_id: id_seguro
+  aws_secret_access_key: key_seguro
+  aws_bucket_name: dev.mybarista.com
+  aws_bucket_region: us-east-1
 
 environment:
-  secret_key_base: supersecretkeybase
-```
-
-**Acceso a foursquare**   
-Se agrega las siguientes variables de entorno:  
-``` 
-export FOURSQUARE_APP_ID=Client ID foursquare   
-export FOURSQUARE_APP_SECRET=Client Secret foursquare   
+  secret_key_base: makingdevs
+  foursquare_app_id: id_seguro
+  foursquare_app_secret: secret_seguro
+  aws_access_key_id: id_seguro
+  aws_secret_access_key: key_seguro
+  aws_bucket_name: dev.mybarista.com
+  aws_bucket_region: us-east-1
 ```
