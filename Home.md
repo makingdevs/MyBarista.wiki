@@ -20,7 +20,7 @@ Welcome to the checkable wiki!
 - [[US13-Seguir usuarios]]
 - [[US14-Búsquedas]] OK
 - [[US15-Mapas]]
-- [[US16-Comentarios] ]OK
+- [[US16-Comentarios] ] OK
 - [[US17-Compartir en FB]]
 - [[US18 Checkin con 4sq]]
 - [[US19 Timeline]]
