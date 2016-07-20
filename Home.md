@@ -25,3 +25,4 @@ Welcome to the checkable wiki!
 - [[US18 Checkin con 4sq]]
 - [[US19 Timeline]]
 - [[US20 Notificacion de comentarios]]
+- [[US21 Recuperar contraseña]]   
